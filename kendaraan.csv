@@ -1,0 +1,14 @@
+KodeKendaraan,Merk,Jenis,Tahun,HargaPerHari,Stok
+K001,Toyota Avanza,Mobil,2021,350000,3
+K002,Honda Brio,Mobil,2022,300000,2
+K003,Daihatsu Xenia,Mobil,2020,320000,4
+K004,Suzuki Ertiga,Mobil,2021,380000,2
+K005,Mitsubishi Xpander,Mobil,2023,450000,3
+K006,Toyota Innova Reborn,Mobil,2022,550000,2
+K007,Honda Vario 160,Motor,2023,100000,6
+K008,Yamaha NMAX,Motor,2022,150000,4
+K009,Honda Beat,Motor,2021,80000,8
+K010,Honda PCX,Motor,2023,160000,3
+K011,Toyota Hiace,Minibus,2021,900000,1
+K012,Isuzu Elf,Minibus,2020,1000000,1
+K0010,Avanza,Mobil,2020,150000,7

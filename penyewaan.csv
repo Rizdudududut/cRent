@@ -1,0 +1,5 @@
+IDSewa,KodeKendaraan,NamaPenyewa,LamaSewa,TotalBayar,Status,Denda
+S001,K001,Andi Pratama,3,1050000,1,0
+S002,K007,Budi Santoso,2,200000,0,0
+S004,K005,Dewi Lestari,4,1800000,1,225000
+S005,K005,Dewi Lestari,4,1800000,1,225000
